@@ -4,3 +4,10 @@ An antibiotic is therapeutic agent used to treat bacterial infections. Antibioti
 
 
 The World Health Organization have classified antimicrobial resistance as a "serious threat [that] is no longer a prediction for the future, it is happening right now in every region of the world and has the potential to affect anyone, of any age, in any country".[PDF](https://apps.who.int/iris/bitstream/handle/10665/112642/9789241564748_eng.pdf).
+
+
+Useful resources
+----------
+
+The truth about Antibiotics
+>Wild alligators and a sewage works are just two of the places Angela Rippon discovers that scientists are looking for new ways to fight bacterial infections. Angela reveals how a growing number of bacterial diseases are becoming resistant to the antibiotics currently in use. If nothing is done, millions could die. [BBC iPlayer](https://www.bbc.co.uk/iplayer/episode/b0c1nl68/the-truth-about-19-antibiotics)
