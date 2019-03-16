@@ -8,7 +8,7 @@ The World Health Organization have classified antimicrobial resistance as a "ser
 >Antibiotics are a special category of antimicrobial drugs that underpin modern medicine as we know it: if they lose their effectiveness, key medical procedures (such as gut surgery, caesarean sections, joint replacements, and treatments that depress the immune system, such as chemotherapy for cancer) could become too dangerous to perform.
 
 
-Useful resources
+Public Information Resources
 ----------
 
 The truth about Antibiotics
