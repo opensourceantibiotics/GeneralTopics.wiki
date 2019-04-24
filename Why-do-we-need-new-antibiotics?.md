@@ -21,3 +21,5 @@ Public Health England antibiotic resistance appeal
 TED Talk on 
 [YouTube Video](https://youtu.be/znnp-Ivj2ek)
 
+We ignore the disaster in the antibiotics market at our peril
+>There is no viable path for new drugs, however valuable they are to society. [Link](https://wellcome.ac.uk/news/we-ignore-disaster-antibiotics-market-our-peril)
